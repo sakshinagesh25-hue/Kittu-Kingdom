@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kittu Code Kingdom</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section id="homeView" class="home">
+    <div class="home-card">
+      <h1 class="home-title"><span class="spark">✨</span> Kittu Code Kingdom</h1>
+      <p class="home-sub" id="homeSubtitle"></p>
+      <div class="home-actions">
+        <button id="startBtn" class="btn btn-primary"></button>
+        <button id="continueBtn" class="btn btn-light hidden"></button>
+      </div>
+    </div>
+  </section>
+
+  <main id="appView" class="container hidden">
+    <div class="topbar">
+      <div class="brand">Kittu Code Kingdom</div>
+      <div class="topbar-controls">
+        <span class="chip" id="pointsChip"></span>
+        <span class="chip" id="levelChip"></span>
+        <span class="chip" id="streakChip"></span>
+        <button id="themeBtn" class="btn btn-light"></button>
+        <button id="langBtn" class="btn btn-light"></button>
+      </div>
+    </div>
+
+    <section class="progress-wrap card">
+      <div class="progress-head">
+        <strong id="progressTitle"></strong>
+        <span id="progressText"></span>
+      </div>
+      <div class="progress-bar">
+        <div id="progressFill" class="progress-fill"></div>
+      </div>
+    </section>
+
+    <section class="menu-grid" id="menu"></section>
+
+    <section class="card" id="content"></section>
+
+    <p class="footer-note">Local app | HTML + CSS + JS + LocalStorage</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
